@@ -1,0 +1,11 @@
+{
+  "name": "static-200rps",
+  "repetitions": 3,
+  "warmupSeconds": 30,
+  "seed": 42,
+  "server": { "maxThreads": 200, "clientMaxConnections": 10000, "requestTimeoutMs": 30000, "heap": "1g" },
+  "sustainable": { "maxErrorRate": 0.001, "maxP99OverheadMs": 500, "minAchievedRatio": 0.95 },
+  "scenarios": [
+    { "name": "static-200rps-1s", "type": "STATIC", "rate": 200, "durationSeconds": 90, "mockDelayMs": 1000 }
+  ]
+}

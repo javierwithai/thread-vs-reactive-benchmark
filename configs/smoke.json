@@ -1,0 +1,9 @@
+{
+  "name": "smoke",
+  "repetitions": 1,
+  "warmupSeconds": 3,
+  "calibrationSeconds": 3,
+  "scenarios": [
+    { "name": "static-50", "type": "STATIC", "rate": 50, "durationSeconds": 6, "mockDelayMs": 200 }
+  ]
+}

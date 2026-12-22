@@ -1,0 +1,10 @@
+{
+  "name": "sweep-100-to-600",
+  "repetitions": 3,
+  "warmupSeconds": 30,
+  "seed": 42,
+  "server": { "maxThreads": 200, "clientMaxConnections": 10000, "requestTimeoutMs": 30000, "heap": "1g" },
+  "scenarios": [
+    { "name": "sweep-1s", "type": "SWEEP", "startRate": 100, "endRate": 600, "step": 100, "stepDurationSeconds": 30, "mockDelayMs": 1000 }
+  ]
+}
